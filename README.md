@@ -17,7 +17,7 @@ Explore my projects and achievements on my
 
 ---
 
-## 💫 About Me:
+## About Me:
 - Data Analyst @ HCCB | Python • SQL • Power BI • SAP & SharePoint Automation • SFDC & SharePoint Dashboards | Helping Businesses Identify Growth Opportunities & Risks Through Advanced EDA.
 - Data Analyst with 3+ years of experience leveraging SQL, Python, and Power BI to analyze data, optimize workflows, automate business processes, and deliver actionable insights for data-driven decision-making.
 - Proficient in SQL, Python, Power BI, and Exploratory Data Analysis (EDA), with expertise in transforming complex datasets into meaningful visualizations, dashboards, and strategic business reports.
@@ -28,7 +28,7 @@ Explore my projects and achievements on my
 
 ---
 
-## 🛠️ Skills:
+## Skills:
 - **Languages**: Python, SQL
 - **Programming & Automation**: Python (Pandas, NumPy, PySpark, Regex), SAP Reporting Automation
 - **Data Analysis & Visualization**: Advanced Excel, Power BI, Salesforce (SFDC) Reporting, Microsoft SharePoint, Exploratory Data Analysis (EDA), Matplotlib, Seaborn, Predictive Analytics
