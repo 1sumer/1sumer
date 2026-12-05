@@ -18,40 +18,42 @@ Explore my projects and achievements on my
 ---
 
 ## 💫 About Me:
-- Data Analyst @ HCCB | Python • SQL • Power BI • Machine Learning | Helping Businesses Identify Growth Opportunities & Risks Through Advanced EDA.
-- Data Analyst with 3+ years of experience leveraging SQL, Python, and Power BI to analyze data, optimize workflows,automate business processes, and deliver actionable insights for data-driven decision-making.
-- Proficient in SQL, Python, Power BI, and Exploratory Data Analysis (EDA), with expertise in transforming complex datasets into meaningful visualizations, dashboards, and strategic business reports.  
-- Experienced in developing interactive dashboards, monitoring KPIs, conducting trend analysis, and creating automated reporting solutions to enhance operational efficiency and business performance.
+- Data Analyst @ HCCB | Python • SQL • Power BI • SAP & SharePoint Automation • SFDC & SharePoint Dashboards | Helping Businesses Identify Growth Opportunities & Risks Through Advanced EDA.
+- Data Analyst with 3+ years of experience leveraging SQL, Python, and Power BI to analyze data, optimize workflows, automate business processes, and deliver actionable insights for data-driven decision-making.
+- Proficient in SQL, Python, Power BI, and Exploratory Data Analysis (EDA), with expertise in transforming complex datasets into meaningful visualizations, dashboards, and strategic business reports.
+- Experienced in automating SAP report extraction into Microsoft SharePoint, building Power BI dashboards powered by SharePoint and Salesforce (SFDC) report sources, monitoring KPIs, and creating automated reporting solutions to enhance operational efficiency.
 - Skilled in designing and deploying intelligent automation solutions using Microsoft Copilot Studio, Power Automate, and Python-based workflows to streamline business operations and improve productivity.
-- Strong understanding of Machine Learning, predictive analytics, and AI-driven solutions, utilizing Python to develop datadriven models, solve business challenges, and enhance operational efficiency.    
-- Reach me at: [sameerpasha658@gmail.com](mailto:[sameerpasha658@gmail.com]) 
+- Strong understanding of Machine Learning, predictive analytics, and AI-driven solutions, utilizing Python to develop data-driven models, solve business challenges, and enhance operational efficiency.
+- Reach me at: [sameerpasha658@gmail.com](mailto:sameerpasha658@gmail.com)
 
 ---
 
 ## 🛠️ Skills:
 - **Languages**: Python, SQL
-- **Programming & Automation**: Python (Pandas, Numpy, PySpark, Regex).
-- **Data Analysis & Visualization**: Advanced Excel, Power BI, Exploratory Data Analysis (EDA), Matplotlib, Seaborn, Predictive Analytics
+- **Programming & Automation**: Python (Pandas, NumPy, PySpark, Regex), SAP Reporting Automation
+- **Data Analysis & Visualization**: Advanced Excel, Power BI, Salesforce (SFDC) Reporting, Microsoft SharePoint, Exploratory Data Analysis (EDA), Matplotlib, Seaborn, Predictive Analytics
 - **Statistical Analysis**: Probability Distributions, Descriptive Statistics, Regression Analysis, Hypothesis Testing, Predictive Models
 - **Data Management**: MySQL, MongoDB, ETL Processes, Data Cleaning, Data Modeling
-- **Business Intelligence**: Dashboard Creation, Reporting, and KPI Monitoring.
-- **Tools & Technologies**: Git, GitHub, Jupyter Notebooks, VS Code.
-- **AI & Automation:**: Microsoft Copilot Studio, Power Automate (AI Flows), AI Agents, Python Automation, GUI (Tkinter), Email Automation (SMTP), Web Scraping (BeautifulSoup, Selenium)  
-- **Machine Learning**: Supervised & Unsupervised Learning, Scikit-Learn.
+- **Business Intelligence**: Dashboard Creation, Reporting, and KPI Monitoring
+- **Tools & Technologies**: Git, GitHub, Jupyter Notebooks, VS Code
+- **AI & Automation**: Microsoft Copilot Studio, Power Automate (AI Flows), AI Agents, Python Automation, GUI (Tkinter), Email Automation (SMTP), Web Scraping (BeautifulSoup, Selenium)
+- **Machine Learning**: Supervised & Unsupervised Learning, Scikit-Learn
 - **Cloud & Big Data**: AWS (S3, Athena, Glue)
-- **Soft skills**: problem-solving, analytical thinking, and team collaboration.
+- **Soft Skills**: Problem-solving, analytical thinking, and team collaboration
 
 ---
 
 ## Experience
-### Hindustan Coca-Cola Beverages (HCCB), Bengaluru  
+### Hindustan Coca-Cola Beverages (HCCB), Bengaluru
 **Data Analyst** | *2025 - Present*
+- Automated SAP reporting workflows by extracting reports from SAP and uploading data into Microsoft SharePoint, reducing manual effort and ensuring timely data availability.
+- Built interactive Power BI dashboards utilizing Microsoft SharePoint and Salesforce (SFDC) report sources to monitor KPIs and improve visibility into business performance.
 - Conducted in-depth exploratory data analysis on complex corporate datasets to uncover actionable business insights and support data-driven strategies across cross-functional teams.
 - Applied predictive analytics and statistical techniques using Python to identify trends, forecast outcomes, and contribute to strategic business initiatives.
 - Designed and deployed interactive Power BI dashboards and visualizations to track key performance indicators (KPIs), improving visibility into business performance and operational metrics.
 - Architected and implemented intelligent AI agents using Microsoft Copilot Studio and Power Automate to automate business workflows, streamline support processes, and enhance operational efficiency.
 
-### Analogica Software Dev Pvt Ltd, Bengaluru  
+### Analogica Software Dev Pvt Ltd, Bengaluru
 **Data Analyst & Python Automation Engineer** | *2023 - 2025*
 - Performed comprehensive exploratory data analysis (EDA) on large datasets to extract actionable insights and improve operational efficiency.
 - Developed and maintained SQL-based data pipelines, optimizing workflows and enhancing data processing performance.
@@ -112,10 +114,11 @@ Explore my projects and achievements on my
 ---
 
 ## Blogs:
+- [**From Manual Exports to Automated Insights: Integrating SAP, SharePoint, Salesforce, and Power BI**](https://www.linkedin.com/pulse/from-manual-exports-automated-insights-integrating-sap-sumer-pasha-skgac) 
 - [**The Importance of SQL in Today's World**](https://certisured.com/blogs/the-importance-of-sql-in-today-s-world-a-fundamental-data-manipulation-language)  
 - [**Python’s OOP Revolution**](https://certisured.com/blogs/python-oop-revolution/)  
 - [**Mastering Data Cleaning with Python: Pandas, Matplotlib, and Seaborn**](https://www.linkedin.com/pulse/mastering-data-cleaning-python-pandas-matplotlib-seaborn-sumer-pasha-wjjuc)  
-- [**Understanding Regularization: How to Prevent Overfitting in Machine Learning Models**](https://www.linkedin.com/pulse/understanding-regularization-how-prevent-overfitting-machine-pasha-mqwqc) 
+- [**Understanding Regularization: How to Prevent Overfitting in Machine Learning Models**](https://www.linkedin.com/pulse/understanding-regularization-how-prevent-overfitting-machine-pasha-mqwqc)
 
 ---
 
